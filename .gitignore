@@ -1,0 +1,18 @@
+# .NET / Visual Studio
+bin/
+obj/
+.vs/
+*.user
+*.suo
+TestResults/
+*.db
+logs/
+
+# Node / React
+frontend/node_modules/
+frontend/dist/
+frontend/coverage/
+
+# OS
+.DS_Store
+Thumbs.db
